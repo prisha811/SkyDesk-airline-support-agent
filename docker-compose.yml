@@ -1,0 +1,14 @@
+services:
+  skydesk:
+    build: .
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:8000:8000"   # your PC: only this computer. On a server, BIND_ADDRESS=0.0.0.0 goes in .env
+    env_file: .env              # JWT_SECRET, Groq key... passed at run time, never baked into the image
+    environment:
+      DATABASE_URL: sqlite:////data/skydesk.db
+    volumes:
+      - skydesk-data:/data      # the database survives restarts
+    restart: unless-stopped
+
+volumes:
+  skydesk-data:

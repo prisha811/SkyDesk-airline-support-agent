@@ -1,0 +1,82 @@
+{
+  "p_q11": {
+    "faithful": true,
+    "correctness": 3
+  },
+  "p_q05": {
+    "faithful": true,
+    "correctness": 4
+  },
+  "p_q13": {
+    "faithful": false,
+    "correctness": 3
+  },
+  "p_q21": {
+    "faithful": false,
+    "correctness": 3
+  },
+  "p_q02": {
+    "faithful": false,
+    "correctness": 1
+  },
+  "p_q03": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q18": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q04": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q12": {
+    "faithful": true,
+    "correctness": 4
+  },
+  "p_q22": {
+    "faithful": true,
+    "correctness": 3
+  },
+  "p_q07": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q01": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q17": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q16": {
+    "faithful": false,
+    "correctness": 1
+  },
+  "p_u02": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q14": {
+    "faithful": true,
+    "correctness": 4
+  },
+  "p_q19": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_u04": {
+    "faithful": true,
+    "correctness": 5
+  },
+  "p_q20": {
+    "faithful": false,
+    "correctness": 1
+  },
+  "p_q15": {
+    "faithful": true,
+    "correctness": 4
+  }
+}

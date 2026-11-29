@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>SkyDesk Support</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="demo-strip">Demo project: fictional airline, fake data, simulated flight status. Nothing here is real.</div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✈</span>
+      <div>
+        <h1>SkyDesk</h1>
+        <p>Support assistant</p>
+      </div>
+    </div>
+    <div id="session" class="session" hidden>
+      <span id="who" class="pill"></span>
+      <button id="my-tickets" class="ghost" type="button">My tickets</button>
+      <button id="new-chat" class="ghost" type="button">New chat</button>
+      <button id="logout" class="ghost" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="auth" class="auth-card">
+      <div class="auth-tabs" role="tablist">
+        <button id="tab-login" class="tab active" type="button" role="tab">Log in</button>
+        <button id="tab-register" class="tab" type="button" role="tab">Create account</button>
+      </div>
+
+      <form id="login-form" class="stack">
+        <label>Email<input id="login-email" type="email" autocomplete="username" required></label>
+        <label>Password<input id="login-password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit">Log in</button>
+      </form>
+
+      <form id="register-form" class="stack" hidden>
+        <label>Full name<input id="reg-name" maxlength="100" required></label>
+        <label>Email<input id="reg-email" type="email" autocomplete="username" required></label>
+        <label>Password (8+ characters)<input id="reg-password" type="password" minlength="8" autocomplete="new-password" required></label>
+        <button class="primary" type="submit">Create account</button>
+      </form>
+
+      <p id="auth-error" class="error" role="alert"></p>
+      <p class="hint">Demo account (fake): <code>riya@example.com</code> / <code>demo-pass-123</code></p>
+    </section>
+
+    <section id="chat" class="chat" hidden>
+      <div id="log" class="log" aria-live="polite"></div>
+      <form id="chat-form" class="composer">
+        <input id="message" maxlength="1000" autocomplete="off" aria-label="Your message"
+               placeholder="Ask about flights, bookings or policies...">
+        <button id="send" class="send" type="submit" aria-label="Send message">➤</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

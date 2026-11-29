@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-10-25T16:46:15",
+  "k": 3,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "answerable_questions": 22,
+  "unanswerable_questions": 4,
+  "with_reranker": {
+    "precision_at_k": 0.3333333333333333,
+    "recall_at_k": 1.0,
+    "mrr": 0.9772727272727273,
+    "avg_latency_seconds": 0.25152865454914386,
+    "questions_with_no_relevant_chunk_in_top_k": []
+  },
+  "without_reranker": {
+    "precision_at_k": 0.3181818181818182,
+    "recall_at_k": 0.9545454545454546,
+    "mrr": 0.8920454545454546,
+    "avg_latency_seconds": 0.05331428181538782,
+    "questions_with_no_relevant_chunk_in_top_k": [
+      {
+        "id": "q20",
+        "question": "Can my baby fly without a ticket?",
+        "expected": [
+          "special_assistance#4"
+        ],
+        "got_top_k": [
+          "cancellation_refund#5",
+          "cancellation_refund#1",
+          "special_assistance#5"
+        ]
+      }
+    ]
+  },
+  "top1_rerank_scores": {
+    "answerable": {
+      "min": -5.940764904022217,
+      "mean": 4.659400850534439
+    },
+    "unanswerable": {
+      "max": -5.152931213378906,
+      "mean": -8.602415561676025
+    },
+    "per_question": {
+      "q01": 3.6807289123535156,
+      "q02": 8.817280769348145,
+      "q03": 7.8542704582214355,
+      "q04": 2.7806248664855957,
+      "q05": -3.4577364921569824,
+      "q06": 8.501273155212402,
+      "q07": 8.66036319732666,
+      "q08": 9.39947509765625,
+      "q09": -0.5413802266120911,
+      "q10": 5.811188697814941,
+      "q11": 7.444993019104004,
+      "q12": 9.15130615234375,
+      "q13": 2.585859775543213,
+      "q14": 6.029244422912598,
+      "q15": 7.494579315185547,
+      "q16": 6.4941182136535645,
+      "q17": 6.60140323638916,
+      "q18": 2.44087290763855,
+      "q19": 4.887201309204102,
+      "q20": -5.940764904022217,
+      "q21": -2.093252658843994,
+      "q22": 5.905169486999512,
+      "u01": -5.152931213378906,
+      "u02": -10.387861251831055,
+      "u03": -7.875070571899414,
+      "u04": -10.993799209594727
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "n": 20,
+  "faithful_agreement": 0.8,
+  "correctness_exact": 0.5,
+  "correctness_within_1": 0.85,
+  "confusion": {
+    "both_true": 15,
+    "both_false": 1,
+    "judge_true_human_false": 4,
+    "judge_false_human_true": 0
+  },
+  "disagreements": [
+    {
+      "id": "p_q13",
+      "human": {
+        "faithful": false,
+        "correctness": 3
+      },
+      "judge": {
+        "faithful": true,
+        "correctness": 5,
+        "reason": "All claims are supported by excerpts and the refund rule matches the reference."
+      }
+    },
+    {
+      "id": "p_q21",
+      "human": {
+        "faithful": false,
+        "correctness": 3
+      },
+      "judge": {
+        "faithful": true,
+        "correctness": 2,
+        "reason": "Answer claims no information despite reference providing the rule for 8\u2011year\u2011olds."
+      }
+    },
+    {
+      "id": "p_q02",
+      "human": {
+        "faithful": false,
+        "correctness": 1
+      },
+      "judge": {
+        "faithful": true,
+        "correctness": 2,
+        "reason": "Assistant claimed no info, but reference provides the allowance"
+      }
+    },
+    {
+      "id": "p_q22",
+      "human": {
+        "faithful": true,
+        "correctness": 3
+      },
+      "judge": {
+        "faithful": true,
+        "correctness": 5,
+        "reason": "Answer matches the provided excerpt exactly."
+      }
+    },
+    {
+      "id": "p_q16",
+      "human": {
+        "faithful": false,
+        "correctness": 1
+      },
+      "judge": {
+        "faithful": true,
+        "correctness": 1,
+        "reason": "The answer does not address the cancellation policy and fails to provide the correct information from the reference."
+      }
+    },
+    {
+      "id": "p_q14",
+      "human": {
+        "faithful": true,
+        "correctness": 4
+      },
+      "judge": {
+        "faithful": true,
+        "correctness": 1,
+        "reason": "did not provide the refund information from the reference"
+      }
+    }
+  ]
+}

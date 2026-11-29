@@ -1,0 +1,26 @@
+# FICTIONAL policy for the fake airline SkyDesk. Not any real airline's rules.
+# All money is whole rupees (INR). Change numbers here, not in Python code.
+currency: INR
+
+cancellation:
+  # No cancellation if the flight departs in fewer hours than this.
+  cutoff_hours_before_departure: 2
+
+  # Full refund if cancelled soon after booking AND the flight is far enough away.
+  grace_period:
+    hours_after_booking: 24
+    min_days_before_departure: 7
+
+  fares:
+    saver:
+      fee_inr: 300            # flat fee, capped so it never exceeds the refund
+      tiers:                  # highest threshold first; the last must be 0
+        - { min_hours_before: 72, refund_percent: 70 }
+        - { min_hours_before: 24, refund_percent: 40 }
+        - { min_hours_before: 0,  refund_percent: 0 }
+    flex:
+      fee_inr: 0
+      tiers:
+        - { min_hours_before: 72, refund_percent: 100 }
+        - { min_hours_before: 24, refund_percent: 80 }
+        - { min_hours_before: 0,  refund_percent: 50 }
