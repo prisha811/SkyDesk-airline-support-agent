@@ -13,6 +13,9 @@ COPY config ./config
 COPY data ./data
 COPY static ./static
 
+# Fail the BUILD (not the running server) if any dependency is missing.
+RUN python -c "import app.api.main, faiss, sentence_transformers"
+
 # Download the two small search models now, so the container starts quickly.
 RUN python -c "from sentence_transformers import SentenceTransformer, CrossEncoder; SentenceTransformer('BAAI/bge-small-en-v1.5'); CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2')"
 
